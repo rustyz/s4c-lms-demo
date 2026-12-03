@@ -1,0 +1,15 @@
+{
+  "$schema": "https://playground.wordpress.net/blueprint-schema.json",
+  "landingPage": "/wp-admin/admin.php?page=masteriyo",
+  "features": { "networking": true },
+  "steps": [
+    {
+      "step": "importWordPressFiles",
+      "wordPressFilesZip": {
+        "resource": "url",
+        "url": "https://raw.githubusercontent.com/rustyz/s4c-lms-demo/main/s4c-lms-demo.zip"
+      }
+    },
+    { "step": "login", "username": "admin", "password": "password" }
+  ]
+}
